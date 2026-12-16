@@ -7,7 +7,13 @@ Le voyageur indique la ville, le nombre de personnes et les dates. L'application
 ## Liens
 
 - Pilotage : [GitHub Project HotelRooms](https://github.com/users/Chris59-dev/projects/1) (vues Roadmap et Kanban)
-- Maquettes : [Figma](https://www.figma.com/design/nqNMxMdShpDmnKxDhntNtG)
+- Maquettes : [Excalidraw des 4 écrans](docs/maquettes-excalidraw.png) et [Figma, design system](https://www.figma.com/design/nqNMxMdShpDmnKxDhntNtG)
+
+## Maquettes
+
+Parcours : Recherche → Liste des promos → Détail de l'offre → Ma liste.
+
+![Maquettes des 4 écrans](docs/maquettes-excalidraw.png)
 
 ## Stack
 
