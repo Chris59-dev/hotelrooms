@@ -6,7 +6,7 @@ Le voyageur indique la ville, le nombre de personnes et les dates. L'application
 
 ## Liens
 
-- Pilotage : [GitHub Project HotelRooms](https://github.com/users/Chris59-dev/projects) (vues Roadmap et Kanban)
+- Pilotage : [GitHub Project HotelRooms](https://github.com/users/Chris59-dev/projects/1) (vues Roadmap et Kanban)
 - Maquettes : [Figma](https://www.figma.com/design/nqNMxMdShpDmnKxDhntNtG)
 
 ## Stack
