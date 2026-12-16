@@ -31,11 +31,14 @@ Ruby on Rails 8, PostgreSQL, Devise, Bootstrap 5, simple_form. Déploiement sur 
 
 ## Organisation
 
+Lancement du projet : réunion d'onboarding le lundi 04/01/2027.
+
+
 - **Roadmap** (vue Timeline) : 4 phases, une échéance (milestone) à la fin de chaque phase.
-  1. Cadrage & conception, du 07/12 au 11/12/2026 (M1 · Conception validée)
-  2. Setup & back-end, du 14/12 au 23/12/2026 (M2 · Back-end MVP)
-  3. Front-end & intégration, du 04/01 au 15/01/2027 (M3 · Parcours complet intégré)
-  4. Tests, recette & mise en prod, du 18/01 au 29/01/2027 (M4 · Mise en production)
+  1. Cadrage & conception, du 04/01 au 08/01/2027 (M1 · Conception validée)
+  2. Setup & back-end, du 11/01 au 22/01/2027 (M2 · Back-end MVP)
+  3. Front-end & intégration, du 25/01 au 05/02/2027 (M3 · Parcours complet intégré)
+  4. Tests, recette & mise en prod, du 08/02 au 19/02/2027 (M4 · Mise en production)
 - **Kanban** (vue Board) : Backlog → Ready → In progress → In review → Done. Une carte par issue, avec une priorité (P0 à P2), un·e développeur·euse responsable et des dates.
 - **Dépendances** : chaque issue indique les issues qui la bloquent (relation « Blocked by » de GitHub).
 - **Rituels** : daily de 15 min, revue de sprint chaque vendredi, point d'avancement publié dans le Project.
